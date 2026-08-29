@@ -1,0 +1,7 @@
+{
+  "name": "Learner's Academy Chack Ayia",
+  "description": "Fee management mobile application for Learner's Academy Chack Ayia with student records, 12-month fee tracking, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
